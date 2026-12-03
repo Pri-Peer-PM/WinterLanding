@@ -13,8 +13,9 @@ A landing page inspired by winter.inc with lead capture functionality and Supaba
 
 ## Branches
 
-- **`main`** - Web deployment branch (clean codebase, excludes assets)
-- **`local`** - Local development branch (includes PDF and brand image)
+- **`dev`** - Local development (includes PDF and brand image, runs on localhost:8080)
+- **`stage`** - Staging environment (clean codebase, deployed to Vercel preview)
+- **`production`** - Production environment (clean codebase, deployed to Vercel production)
 
 ## Installation
 
